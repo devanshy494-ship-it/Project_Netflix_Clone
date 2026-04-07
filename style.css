@@ -389,3 +389,36 @@ footer .div1{
 .foot ul{
     list-style: none;
 }
+/* FAQ Styles */
+.q {
+  cursor: pointer;
+  position: relative;
+}
+
+.answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  color: #fff;
+  font-size: 1rem;
+  padding: 0 2rem;
+  background-color: #303030;
+}
+
+.q.open .answer {
+  padding: 1.5rem 2rem;
+}
+
+.q span {
+  position: absolute;
+  right: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.8rem;
+  transition: transform 0.3s ease;
+  color: #fff;
+}
+
+.q.open span {
+  transform: translateY(-50%) rotate(45deg);
+}
